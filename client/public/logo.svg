@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" role="img" aria-label="Apex Construction Group logo">
+  <defs>
+    <linearGradient id="apex-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="68" height="68" rx="14" fill="#0A1F33"/>
+  <path d="M36 12 L62 58 L48 58 L36 34 L24 58 L10 58 Z" fill="url(#apex-grad)"/>
+  <rect x="17" y="58" width="38" height="4" rx="2" fill="#FFFFFF"/>
+  <text x="84" y="34" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="0.5" fill="#0A1F33">APEX</text>
+  <text x="84" y="56" font-family="Archivo, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="#F97316">CONSTRUCTION GROUP</text>
+</svg>
